@@ -1,73 +1,60 @@
-Live Demo: https://codesenseiai.vercel.app/
+<div align="center">🚀 CodeSensei AI</div>
+<div align="center">AI-Powered Code Reviewer for Developers</div>
+<div align="center">
 
-CodeSensei AI is an intelligent, developer-focused tool that instantly reviews your code using AI.
-It highlights bugs, logic issues, anti-patterns, and provides clean fixes and improvement suggestions — just like a senior engineer reviewing your PR.
+🔗 Live Demo: https://codesenseiai.vercel.app/
 
-Beautiful UI • Fast Output • Zero Setup • Works For Every Developer 👨‍💻⚡
+⚡ Instant Reviews • 🧠 Gemini-Powered • 🎨 Beautiful UI
+
+</div> <br>
+⭐ Overview
+
+CodeSensei AI reviews your code instantly using Google Gemini and provides:
+
+❌ Bad Code Identification
+
+🔍 Issue Breakdown
+
+✅ Clean Fix Recommendations
+
+💡 Improvement Tips
+
+🧹 Best Practice Suggestions
+
+Just paste your code → hit Review → get a senior-engineer-level review in seconds.
 
 ✨ Features
-🔍 Smart AI Code Review
 
-Detects syntax & logic errors
+Smart AI Code Review (syntax, logic, anti-patterns, structure)
 
-Identifies bad practices
+Detailed Markdown Output
 
-Suggests clean & optimized fixes
+Sexy Developer UI (dark, glassmorphism, smooth layout)
 
-Provides improvement tips
+Fast Response Time
 
-Markdown-based detailed feedback
+No login • No setup • Just code
 
-⚡ Fast & Lightweight
+Mobile-responsive design
 
-Instantly processes code
-
-Powered by Google Gemini
-
-Smooth, responsive UI
-
-🎨 Modern Developer Interface
-
-Monaco-style code editor
-
-Dark theme
-
-Glassmorphism UI
-
-Beautiful animations
-
-Fully responsive layout
-
-🌐 Live Deployment
-
-Frontend: Vercel
-
-Backend: Render
-
-API endpoint: /ai/get-review
-
-🔗 Live Website
+🌐 Live Demo
 
 👉 https://codesenseiai.vercel.app/
 
-Paste your code → Click Review → Get instant intelligent feedback.
+Try it now — it works instantly.
 
 🛠 Tech Stack
 Frontend
 
-React (Vite)
+React + Vite
 
 react-simple-code-editor
 
-Prism.js
+Prism.js + highlight.js
 
-highlight.js
+react-markdown + remark-gfm
 
-react-markdown
-
-remark-gfm
-
-Custom CSS (modern UI)
+Modern CSS UI
 
 Backend
 
@@ -77,4 +64,6 @@ Express.js
 
 Google Gemini API
 
-CORS enabled
+Hosted on Render
+
+📡 API Endpoint
