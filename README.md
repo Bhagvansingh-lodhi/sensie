@@ -1,8 +1,80 @@
-# React + Vite
+Live Demo: https://codesenseiai.vercel.app/
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CodeSensei AI is an intelligent, developer-focused tool that instantly reviews your code using AI.
+It highlights bugs, logic issues, anti-patterns, and provides clean fixes and improvement suggestions — just like a senior engineer reviewing your PR.
 
-Currently, two official plugins are available:
+Beautiful UI • Fast Output • Zero Setup • Works For Every Developer 👨‍💻⚡
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ Features
+🔍 Smart AI Code Review
+
+Detects syntax & logic errors
+
+Identifies bad practices
+
+Suggests clean & optimized fixes
+
+Provides improvement tips
+
+Markdown-based detailed feedback
+
+⚡ Fast & Lightweight
+
+Instantly processes code
+
+Powered by Google Gemini
+
+Smooth, responsive UI
+
+🎨 Modern Developer Interface
+
+Monaco-style code editor
+
+Dark theme
+
+Glassmorphism UI
+
+Beautiful animations
+
+Fully responsive layout
+
+🌐 Live Deployment
+
+Frontend: Vercel
+
+Backend: Render
+
+API endpoint: /ai/get-review
+
+🔗 Live Website
+
+👉 https://codesenseiai.vercel.app/
+
+Paste your code → Click Review → Get instant intelligent feedback.
+
+🛠 Tech Stack
+Frontend
+
+React (Vite)
+
+react-simple-code-editor
+
+Prism.js
+
+highlight.js
+
+react-markdown
+
+remark-gfm
+
+Custom CSS (modern UI)
+
+Backend
+
+Node.js
+
+Express.js
+
+Google Gemini API
+
+CORS enabled
